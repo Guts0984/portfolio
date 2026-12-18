@@ -9,10 +9,9 @@ export interface IProject {
 
 export const projects: IProject[] = [
   {
-    title: "Semianars-webinars",
+    title: "Seminars-webinars",
     projectLink: "https://seminar-webinar.com.ua/",
-    description:
-      "My first commercial project.",
+    description: "My first commercial project.",
     date: "2026-09-27",
     image: "/images/projects/seminars.png",
   },
